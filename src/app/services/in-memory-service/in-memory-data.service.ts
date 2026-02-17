@@ -1,12 +1,12 @@
 import { Injectable } from '@angular/core';
-import { InMemoryDbService } from 'angular-in-memory-web-api';
+// import { InMemoryDbService } from 'angular-in-memory-web-api';
 import { Hero } from 'src/app/models/hero';
 
 
 @Injectable({
   providedIn: 'root',
 })
-export class InMemoryDataService implements InMemoryDbService {
+export class InMemoryDataService  { //implements InMemoryDbService
   createDb() {
     const heroes = [
       { id: 12, name: 'Dr. Nice' },
